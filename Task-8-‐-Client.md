@@ -1,4 +1,4 @@
-Claro, aqui está uma instrução detalhada e completa para desenvolver a interface do usuário (UI) do cliente para uma plataforma de comércio eletrônico, onde os clientes podem navegar por produtos, adicionar itens ao carrinho, fazer pedidos, etc.:
+uma instrução detalhada e completa para desenvolver a interface do usuário (UI) do cliente para uma plataforma de comércio eletrônico, onde os clientes podem navegar por produtos, adicionar itens ao carrinho, fazer pedidos, etc.:
 
 ### 1. Definição de Requisitos:
 
@@ -61,5 +61,3 @@ Claro, aqui está uma instrução detalhada e completa para desenvolver a interf
 
 - Mantenha a interface do usuário atualizada com correções de bugs, melhorias de desempenho e novas funcionalidades conforme necessário.
 - Considere feedback dos usuários para fazer melhorias contínuas na interface do usuário.
-
-Certifique-se de seguir as práticas recomendadas de design e desenvolvimento de frontend para criar uma interface do usuário de comércio eletrônico robusta, intuitiva e eficaz.
