@@ -53,4 +53,3 @@ uma instrução detalhada e completa para criar um serviço de logística respon
 
 - Considere adicionar recursos adicionais, como notificações de status de entrega, integração com sistemas de gestão de estoque, etc., conforme necessário para atender aos requisitos do seu projeto.
 
-Certifique-se de adaptar este guia de acordo com as necessidades específicas do seu projeto e os requisitos de negócios.
