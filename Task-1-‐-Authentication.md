@@ -8,15 +8,14 @@ Configure o ambiente de desenvolvimento local.
 Crie a estrutura de pastas e arquivos para o serviço de autenticação.
 Organize o código-fonte de forma adequada.
 ### 4. Implemente o Backend:
-a. Banco de Dados:
-Escolha um banco de dados para armazenar informações de usuário (por exemplo, MongoDB, PostgreSQL, MySQL).
-Crie um esquema de banco de dados para armazenar detalhes do usuário (como nome, e-mail, senha criptografada).
+* Banco de Dados: Escolha um banco de dados para armazenar informações de usuário (por exemplo, MongoDB, PostgreSQL, MySQL).
+* Crie um esquema de banco de dados para armazenar detalhes do usuário (como nome, e-mail, senha criptografada).
 b. Backend:
-Crie endpoints para registro, login e geração de tokens JWT.
-Implemente a lógica de validação de entrada para esses endpoints.
-Implemente a lógica de registro, login e geração de tokens JWT.
-Utilize bibliotecas de criptografia adequadas para armazenar senhas de forma segura.
-Integre a autenticação JWT para gerar tokens e verificar a autenticidade dos usuários.
+* Crie endpoints para registro, login e geração de tokens JWT.
+* Implemente a lógica de validação de entrada para esses endpoints.
+* Implemente a lógica de registro, login e geração de tokens JWT.
+* Utilize bibliotecas de criptografia adequadas para armazenar senhas de forma segura.
+* Integre a autenticação JWT para gerar tokens e verificar a autenticidade dos usuários.
 ### 5. Implemente o Frontend (Opcional):
 Se necessário, crie uma interface de usuário para registro e login.
 Conecte-se aos endpoints fornecidos pelo backend para realizar operações de autenticação.
@@ -32,3 +31,4 @@ Configure a escalabilidade e a segurança necessárias para o ambiente de produ�
 ### 9. Monitore e Mantenha:
 Implemente monitoramento para o serviço de autenticação.
 Mantenha o serviço atualizado com patches de segurança e novas funcionalidades, conforme necessário.
+
