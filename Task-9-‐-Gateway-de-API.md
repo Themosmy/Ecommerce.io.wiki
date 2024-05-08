@@ -1,4 +1,4 @@
-Claro, aqui está uma instrução detalhada e completa para desenvolver um gateway de API que encaminha solicitações dos clientes para os serviços apropriados e lida com autenticação e autorização de usuários:
+uma instrução detalhada e completa para desenvolver um gateway de API que encaminha solicitações dos clientes para os serviços apropriados e lida com autenticação e autorização de usuários:
 
 ### 1. Escolha da Tecnologia:
 
@@ -48,5 +48,3 @@ Claro, aqui está uma instrução detalhada e completa para desenvolver um gatew
 ### 10. Melhorias Contínuas:
 
 - Considere feedback dos usuários e métricas de desempenho para fazer melhorias contínuas na funcionalidade e desempenho do gateway de API.
-
-Certifique-se de seguir as melhores práticas de desenvolvimento de API e segurança ao projetar e desenvolver o gateway de API para garantir um sistema confiável, escalável e seguro.
