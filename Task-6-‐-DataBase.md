@@ -1,4 +1,4 @@
-Claro, aqui está uma instrução detalhada e completa para configurar e utilizar um banco de dados relacional, como PostgreSQL, para armazenar dados importantes do sistema, incluindo informações de produtos, pedidos, usuários e detalhes de transações:
+uma instrução detalhada e completa para configurar e utilizar um banco de dados relacional, como PostgreSQL, para armazenar dados importantes do sistema, incluindo informações de produtos, pedidos, usuários e detalhes de transações:
 
 ### 1. Escolha da Plataforma e Instalação:
 
@@ -52,5 +52,3 @@ Claro, aqui está uma instrução detalhada e completa para configurar e utiliza
 
 - Documente a estrutura do banco de dados, incluindo tabelas, campos e relacionamentos.
 - Forneça documentação sobre como configurar o banco de dados e acessar os dados.
-
-Certifique-se de seguir as práticas recomendadas e de segurança ao trabalhar com o PostgreSQL para garantir a integridade, segurança e desempenho dos dados do seu sistema.
