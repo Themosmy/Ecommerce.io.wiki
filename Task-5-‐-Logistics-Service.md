@@ -1,4 +1,4 @@
-Claro, aqui está uma instrução detalhada e completa para criar um serviço de logística responsável pela integração com sistemas de logística para rastreamento de pedidos, geração de etiquetas de envio, etc., desenvolvido utilizando Node.js/Express.js:
+uma instrução detalhada e completa para criar um serviço de logística responsável pela integração com sistemas de logística para rastreamento de pedidos, geração de etiquetas de envio, etc., desenvolvido utilizando Node.js/Express.js:
 
 ### 1. Configuração do Ambiente de Desenvolvimento:
 
