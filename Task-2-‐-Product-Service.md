@@ -10,8 +10,8 @@
 
 ### 3. Banco de Dados:
 
-- Instale o PostgreSQL e configure um banco de dados para armazenar informações sobre produtos.
-- Use Sequelize como ORM para interagir com o banco de dados PostgreSQL.
+- Instale o MySQL e configure um banco de dados para armazenar informações sobre produtos.
+- Use Sequelize como ORM para interagir com o banco de dados MySQL.
 
 ### 4. Implementação do Backend:
 
